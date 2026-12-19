@@ -55,6 +55,8 @@ for key, p in people.items():
     assert refs and len(refs) == len(set(refs)), key
     assert (ROOT/"People"/(key + ".md")).is_file()
     assert (ROOT/"Records"/(p["doc"] + ".md")).is_file()
+    if p.get('deathNote'):
+        assert not p.get('death') and set(p['deathSources'].split()) <= set(refs), key
     used.update(refs)
     for given, family, kind, cite in p.get("aliases",[]):
         assert given and family and kind in ("aka","married","birth") and cite in refs, key
@@ -226,6 +228,9 @@ assert {"1 RESI","2 PLAC Skolegade 13, 4534 Hørve, Danmark"} <= set(harry)
 assert "1 BIRT" not in harry and not any(l.startswith("1 NAME Harry Frode ") for l in harry)
 assert not any(l.startswith("2 DATE 8 JUN 1995") or l.startswith("2 DATE 1 MAY 1995") for l in harry)
 marryon = next(block for block in records.values() if "1 NAME Marryon /Daurehøj/" in block)
+for block in (harry, marryon):
+    assert "1 DEAT Y" in block
+    assert "1 DEAT" not in block
 assert {"1 NAME Marion /Daurehøj/", "1 CONF", "2 DATE 7 APR 1957", "2 DATE 17 MAR 1943"} <= set(marryon)
 assert not any("1 NAME Marion /Jensen/" in block for block in records.values())
 print(f"GEDCOM: {len(gens)} individuals, {len(families)+2} families, 3 private roles, all pointers and relationships resolved")

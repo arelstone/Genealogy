@@ -127,8 +127,8 @@ You
 │                       └── Bodil Jørgensdatter *   Baptised 1768
 │                           └── Jørgen Larsen *   Borup · 1768
 └── Mother
-    ├── Harry Jensen   Died around 1995–97
-    └── Marryon Daurehøj   1943 – c. 1979
+    ├── Harry Jensen   Probably died in 1995
+    └── Marryon Daurehøj   1943 – death year unknown
         ├── Christian Richard Daurehøj   1919–1997
         │   ├── Martin Pedersen   1894–1966
         │   │   ├── Johan Frederik Pedersen   1867–1953

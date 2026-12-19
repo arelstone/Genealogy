@@ -34,6 +34,7 @@ visited=set()
 chap={}
 wall=33
 DA={
+'Probably died in 1995':'Død formentlig i 1995','1943 – death year unknown':'1943 – dødsår uvist',
 'Our Danish family':'Vores danske familie',
 'A private family history    /    December 2026':'En privat familiehistorie    /    december 2026',
 'Inside the atlas':'Indhold',

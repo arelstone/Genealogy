@@ -35,7 +35,7 @@ sources:
   - "Leading the singing · Odsherred Lokalarkiv, B12894"
   - "Family recollection · mother’s parents"
   - "Family recollection · Amager and Odsherred"
-  - "Family identification · 1988 taxi portrait"
+  - "Family identification · archive photograph"
   - "Family recollection · Funen and the burial near Fårevejle"
   - "Family recollection · Amager and Tappernøje"
   - "Den røde lokalbog 1993 · p. 120"
@@ -97,6 +97,12 @@ sources:
   - "Kraks Vejviser · Emmerich Allé, 1978"
   - "Harry Jensen and parcel 4qh · 21 July 1982"
   - "A possible earlier publication · 1 October 1977"
+  - "Tårnby · boys, August 1933"
+  - "Kastrup · boys, August 1933"
+  - "Dragør · boys, August 1933"
+  - "Store Magleby · boys, August 1933"
+  - "Islands Brygges · boys, August 1933"
+  - "Nathanaels · boys, August 1933"
 ---
 
 # Harry Jensen
@@ -111,7 +117,7 @@ sources:
 |---|---|
 | Occupation | Taxi operator |
 | Residence, family recollection | Skolegade 13, 4534 Hørve |
-| Died | Around 1995–1997 (family) |
+| Death, uncertain date | Estimated 1995–97 by family. Both the possible obituary and the probate entry point to spring 1995. |
 | Other parent | [Marryon Daurehøj](marion.md) |
 | Children covered here | Researcher’s mother |
 
@@ -143,7 +149,7 @@ The earlier business address, Vallekildevej 18, is on a 1980 land register leaf 
 - [Where was Harry brought up? · Venstrebladet, 1 May 1995, p. 8](https://www2.statsbiblioteket.dk/mediestream/avis/record/doms_aviser_page:uuid:79a2b8bf-cf46-4f48-acd3-d5637b212d2f/query/%22Harry%20Jensen%20f%C3%B8dt%20opvokset%20H%C3%B8rve%22~18%20%22H%C3%B8rve%20Lillebil%22) — A single page matched Harry Jensen, født, opvokset, Hørve and his business in the index. Hørve is also part of the name of the firm. It should not be read as a birthplace.
 - [The earliest joint advert located · 1990](https://bibliotek.holbaek.dk/sites/default/files/2024-09/Den%20r%C3%B8de%20lokalbog%201990.pdf#page=154) · [Read the excerpt](../Records/Directory-Taxi1990.jpg) — Hørve Lillebil and Asnæs Bilen, Skolegade 13. The advert offers five, seven and nine seats and says the telephone is answered around the clock. It gives the same numbers as the 1991 and 1992 adverts.
 - [Asnæs in 1991 · Harry Jensen at Bobjergvej 8](https://bibliotek.holbaek.dk/sites/default/files/2024-09/Den%20r%C3%B8de%20lokalbog%201991.pdf#page=334) · [Read the excerpt](../Records/Directory-Asnaes1991.jpg) — First column just before the entry for Asnæshvile. Asnæsbilen, Harry Jensen and the number 53 45 02 20 appear together. The same spelling and number recur in 1992 and 1994.
-- [Hørve Lillebil · Harry Jensen, 1994](https://bibliotek.holbaek.dk/sites/default/files/2024-09/Den%20r%C3%B8de%20lokalbog%201994.pdf#page=220) · [Read the excerpt](../Records/Directory-Horve1994.jpg) — Den røde lokalbog 1994, Hørve, printed page 436, second column. The dash repeats Hørve from the preceding group. This entry names Harry Jensen at Skolegade 13. The final six digits of 53 45 66 46 match the taxi in the family-recognised photograph.
+- [Hørve Lillebil · Harry Jensen, 1994](https://bibliotek.holbaek.dk/sites/default/files/2024-09/Den%20r%C3%B8de%20lokalbog%201994.pdf#page=220) · [Read the excerpt](../Records/Directory-Horve1994.jpg) — Den røde lokalbog 1994, Hørve, printed page 436, second column. The dash repeats Hørve from the preceding group. This entry names Harry Jensen at Skolegade 13. The final six digits of 53 45 66 46 match the taxi in the 1988 photograph.
 - [Asnæsbilen · Harry Jensen, 1994](https://bibliotek.holbaek.dk/sites/default/files/2024-09/Den%20r%C3%B8de%20lokalbog%201994.pdf#page=195) · [Read the excerpt](../Records/Directory-Asnaes1994.jpg) — Den røde lokalbog 1994, Asnæs, printed page 387, first column. The name beside Asnæsbilen is Harry Jensen. The directory uses Bobjergvej 8 and 53 45 02 20, as it did in 1992.
 - [Holbæk · Marryon Jensen and Harry Jensen, 4 February 1980](https://www2.statsbiblioteket.dk/mediestream/avis/record/doms_aviser_page:uuid:57b9a04c-a325-4d7a-95c0-c1a66bd35fa3/query/%22Marryon%20Jensen%20Harry%20Jensen%22~5) — A search for both names close together in the text returned only this page in Denmark. Restricted scan. Proximity is evidence for an association, without establishing kinship.
 - [The taxi operator and an August birthday · 10 August 1993, p. 9](https://www2.statsbiblioteket.dk/mediestream/avis/record/doms_aviser_page:uuid:e807523a-a6a6-4cb3-a994-b5644e006694/query/%22taxavognmand%20Harry%20Jensen%20fylder%2060%20%C3%A5r%22~10%20%22H%C3%B8rve%22) — A single result for the occupation, Harry Jensen, fylder, 60 and år near one another, with Hørve on the page. A birthday is plausible. This is a result in the newspaper index, with no view of the item itself.
@@ -151,7 +157,7 @@ The earlier business address, Vallekildevej 18, is on a 1980 land register leaf 
 - [Leading the singing · Odsherred Lokalarkiv, B12894](https://arkiv.dk/vis/6784127) — August 1993, Per Hoffmann Sørensen. The same catalogue describes Harry Madsen singing from a platform in a decorated tent. The firm is Hørve Lillebil. The catalogue gives no explanation for the event.
 - [Family recollection · mother’s parents](../Data_Inventory.md) — Family testimony recorded 18 December 2026. Harry and Marion, with approximate death years inferred from ages.
 - [Family recollection · Amager and Odsherred](../Data_Inventory.md) — The family remembered Hørve Lillebil before seeing the photograph, and recognised Asnæs Bilen when prompted.
-- [Family identification · 1988 taxi portrait](../Data_Inventory.md) — The family recognised Harry in Odsherred Lokalarkiv B19869.
+- [Family identification · archive photograph](../Data_Inventory.md) — The grandchild recognised Harry in an archive photograph. The exchange does not specify which image. The operator, taxi number and Hørve listing independently connect the 1988 picture with the business.
 - [Family recollection · Funen and the burial near Fårevejle](../Data_Inventory.md) — On 19 December 2026 the family placed Marion on Funen and Harry’s resting place near his last home. A variant spelling was considered possible after the archive lead was shown. The family did not know where the couple lived at Marion’s death. Amager was suggested.
 - [Family recollection · Amager and Tappernøje](../Data_Inventory.md) — The family remembers Harry and Marion living near Amagerfælledvej on Amager and in Tappernøje. The order and years are unknown. Neither place can yet be assigned to the time of Marion’s death.
 - [Den røde lokalbog 1993 · p. 120](https://bibliotek.holbaek.dk/sites/default/files/2024-09/Den%20r%C3%B8de%20lokalbog%201993.pdf#page=120)
@@ -213,3 +219,9 @@ The earlier business address, Vallekildevej 18, is on a 1980 land register leaf 
 - [Kraks Vejviser · Emmerich Allé, 1978](https://user-9y8ca5x.cld.bz/Kraks-Vejviser-1978-gaderegister-A-K/346/) — The street is in the first column of page image 346. The listing skips from no. 35 to no. 39. There is no tenant or subscriber shown for number 37.
 - [Harry Jensen and parcel 4qh · 21 July 1982](https://www2.statsbiblioteket.dk/mediestream/avis/record/doms_aviser_page:uuid:b2444535-8038-44b5-bae2-01995ad5e730/query/%22Harry%20Jensen%204%20qh%20Ordrup%22~8) — Holbæk Amts Venstreblad, p. 12. A single national proximity hit matches his name and parcel in the month following the new deed registered on 15 June 1982. The newspaper is restricted. No house number inferred from this result.
 - [A possible earlier publication · 1 October 1977](https://www2.statsbiblioteket.dk/mediestream/avis/record/doms_aviser_page:uuid:dc94a67c-096f-4ca4-8059-994eef59cf23/query/%22Harry%20Jensen%204%20qh%20Ordrup%22~20) — A wider proximity search gives one further hit on p. 13. It predates the 1978 entry. We have no original text to establish its meaning, so we retain the registration date from the official book.
+- [Tårnby · boys, August 1933](https://arkivalieronline.rigsarkivet.dk/da/billedviser?bsid=158008#158008,26529995) — Contraministerial book, images 65–68. No convincing identification near the possible date of 11 August. Supplementary entries and a different date remain possible.
+- [Kastrup · boys, August 1933](https://arkivalieronline.rigsarkivet.dk/da/billedviser?bsid=152524#152524,25393602) — Contraministerial book, images 187–191. No convincing identification near the possible date of 11 August. Supplementary entries and a different date remain possible.
+- [Dragør · boys, August 1933](https://arkivalieronline.rigsarkivet.dk/da/billedviser?bsid=149010#149010,24631486) — Contraministerial book, images 16–17. No convincing identification near the possible date of 11 August. Supplementary entries and a different date remain possible.
+- [Store Magleby · boys, August 1933](https://arkivalieronline.rigsarkivet.dk/da/billedviser?bsid=156922#156922,26314321) — Contraministerial book, images 93–95. No convincing identification near the possible date of 11 August. Supplementary entries and a different date remain possible.
+- [Islands Brygges · boys, August 1933](https://arkivalieronline.rigsarkivet.dk/da/billedviser?bsid=152168#152168,25319495) — Contraministerial book, images 14–17. No convincing identification near the possible date of 11 August. Supplementary entries and a different date remain possible.
+- [Nathanaels · boys, August 1933](https://arkivalieronline.rigsarkivet.dk/da/billedviser?bsid=153973#153973,25671441) — Contraministerial book, images 52–56. No convincing identification near the possible date of 11 August. Supplementary entries and a different date remain possible.

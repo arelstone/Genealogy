@@ -4,7 +4,7 @@ import json
 
 root = Path(__file__).resolve().parent
 fields = {'story','note','life','work','relative','birthplace','baptplace','confplace',
-          'deathplace','cremationplace','intermentplace','memorial','burial'}
+          'deathplace','deathNote','cremationplace','intermentplace','memorial','burial'}
 
 def read_da(key):
     return json.loads((root / 'da' / (key + '.json')).read_text(encoding="utf-8"))

@@ -55,7 +55,7 @@ sources:
 | Baptised | 25 April 1943 · Sønderby Church, Funen |
 | Other recorded names | Marion Daurehøj, Marion Dauerhøj |
 | Confirmed | 7 April 1957 · Dreslette, Funen |
-| Died | About 1979 (family) |
+| Death, uncertain date | Family estimate 1978–79. Possibly reported in February 1980. The family believes she died before the purchase in August 1980. |
 | Parents | [Christian Richard Daurehøj](christianD.md) and [Sonja Christiansen](sonjaC.md) |
 | Other parent | [Harry Jensen](harry.md) |
 | Children covered here | Researcher’s mother |

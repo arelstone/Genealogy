@@ -58,8 +58,6 @@ const tone=k=>'tone-'+(P[k].side||k);
 const life=k=>P[k].life||'';
 function shortLife(k){
   if(k==='yvonne')return 'Født 1920';
-  if(k==='harry')return 'Død ca. 1995–97';
-  if(k==='marion')return '1943 – ca. 1979';
   const label=life(k);
   return label.length>21?label.split(' · ')[0].replace('Sandsynligvis født','Født ca.').replace(/, \d+ år gammel/,'').replace('Sandsynligvis begravet 6. januar','Begravet ca.'):label;
 }
@@ -437,10 +435,11 @@ function facts(k){
   if(p.confirmation)add('Konfirmeret',stamp(p.confirmation,p.confplace),p.confref);
   if(k==='frederik')add('Adopteret','14. november 1893 · København','FO93a');
   for(const [a,b,,w,place,q] of T.families(k)) if(w)add('Viet',together([personName(a===k?b:a),stamp(w,place)]),q);
-  if(k==='harry')add('Muligt fuldt navn','Harry Frode Jensen','HF80');
+  if(k==='harry')add('Sandsynligt navn','Harry Frode Jensen','HF80 HF85m HF85a');
   if(p.work)add('Erhverv',p.work);
   if(p.residence)add('Bopæl ifølge familien',p.residence,p.resref);
-  if(p.death)add(['harry','niels','marion'].includes(k)?'Død ifølge familien':'Død',stamp(p.death,p.deathplace),p.dref||({niels:'F1',harry:'F3',marion:'F3'}[k]));
+  if(p.deathNote)add('Dødstidspunkt',p.deathNote,p.deathSources);
+  else if(p.death)add(k==='niels'?'Død ifølge familien':'Død',stamp(p.death,p.deathplace),p.dref||(k==='niels'?'F1':null));
   if(k==='yvonne')add('Død ifølge familien','I midten af 2000’erne','F1');
   if(p.cremation)add('Kremeret',stamp(p.cremation,p.cremationplace),p.cref);
   if(p.interment)add('Begravet',stamp(p.interment,p.intermentplace),p.iref);

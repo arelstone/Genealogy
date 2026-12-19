@@ -44,16 +44,17 @@
       "sex": "M",
       "generation": 2,
       "side": "h",
-      "life": "Died around 1995–97",
-      "death": "BET 1995 AND 1997",
+      "life": "Probably died in 1995",
       "work": "Taxi operator",
       "story": "You remembered the street and confirmed that Skolegade 13 in Hørve was both his home and a business address. An auction deed to Harry Jensen was registered there on 22 November 1988. Three weeks later a photographer caught Harry in his taxi with a handful of reflectors. The number painted on the door agrees with Hørve Lillebil in the local phone book. In 1991 the directories named him at both firms you remember, Hørve Lillebil and Asnæsbilen.",
       "note": "The earlier business address, Vallekildevej 18, is on a 1980 land register leaf naming Harry Frode Jensen of Ordrup, Fårevejle. Two newspaper index hits in 1985 put the full name near vognmand and Hørve. The Ordrup address also occurs close to the name Marryon Jensen in a possible death notice in February 1980, months before the purchase. These clues make Frode highly likely. Family recollections include a petrol station on Amager, living with Marryon near Amagerfælledvej and in Tappernøje, then a later home near Fårevejle. A birthday notice in the index suggests 11 August 1933. An apparent obituary dated 1 May 1995 and an estate entry on 8 June 1995 point to spring 1995. Neither the birth date nor a death date has been verified. Two party captions say Madsen, a 1990 Asnæs listing says Larsen. The named portrait, the deed and successive directories favour Jensen. His parents, siblings and grave are still unknown. A possible earlier link to Emmerich Alle 37, Dragør rests on a 1978 deed and a plot whose current number is 6, while the 1980 records indicate number 4. No historical renumbering has been proved.",
-      "refs": "F12 Htitle HSG P88 T88 HF80 HFtop T87 T93a T91h HS93 H93wed HS95 H95n H95pet H95born T90a T91e T94h T94a M80n H93fy P93a P93b F3 F5 F6 F8 F10 T93 H93T H95 T95 T96 T84 T92 P95A H91n T98 H85i H86i A86i T92a T91a H95am T89h T89a T90h T90l F11 H93age Hreg HSHv HSFv HSFv2 HSAs HSVa HSSn Hlot Haddress HG95 HG92 HS91 HGmap HGhouse HSal HS88 HFmap HF85m HF85a HO78 HOtop HOmap HT79 HTtop HTmap F13 M80H M80O M80HD M80HO M80HH HOarea HO81 HO81b HT78 HO82 HO77",
+      "refs": "F12 Htitle HSG P88 T88 HF80 HFtop T87 T93a T91h HS93 H93wed HS95 H95n H95pet H95born T90a T91e T94h T94a M80n H93fy P93a P93b F3 F5 F6 F8 F10 T93 H93T H95 T95 T96 T84 T92 P95A H91n T98 H85i H86i A86i T92a T91a H95am T89h T89a T90h T90l F11 H93age Hreg HSHv HSFv HSFv2 HSAs HSVa HSSn Hlot Haddress HG95 HG92 HS91 HGmap HGhouse HSal HS88 HFmap HF85m HF85a HO78 HOtop HOmap HT79 HTtop HTmap F13 M80H M80O M80HD M80HO M80HH HOarea HO81 HO81b HT78 HO82 HO77 HSTa HSKa HSDr HSSM HSIb HSNa",
       "doc": "Odsherred",
       "check": "T88 P88 T94a",
       "residence": "Skolegade 13, 4534 Hørve",
-      "resref": "F12"
+      "resref": "F12",
+      "deathNote": "Estimated 1995–97 by family. Both the possible obituary and the probate entry point to spring 1995.",
+      "deathSources": "F3 HS95 H95n Htitle"
     },
     "marion": {
       "given": "Marryon",
@@ -61,7 +62,7 @@
       "sex": "F",
       "generation": 2,
       "side": "m",
-      "life": "1943 – c. 1979",
+      "life": "1943 – death year unknown",
       "story": "You knew her as Marion and confirmed that the Marryon in the Funen records was your grandmother. She was born in Å and baptised in Sønderby Church. She grew up at Brunshuse. Her local archive holds two friendship albums from her school years. You remember that she and Harry lived near Amagerfælledvej and in Tappernøje.",
       "note": "Her birth and confirmation records agree on the dates and on both parents. A photograph catalogue uses Marion Dauerhøj. The family remembers a death around 1978–79 and believes she had already died by the August 1980 purchase. On 4 February 1980 a newspaper index places Marryon Jensen near Harry Jensen on page 10 and near Højbjergvej 4 and the word død on page 16. The address recurs beside Harry Frode Jensen on a deed in August. Another paper matches age 36. The probable death notice predates his purchase in Hørve. No date of death or marriage is established.",
       "refs": "SB43 DR57 F11 F3 F13 M80HD M80H M80HO M80HH M80n M80O M80y HF80 F8 F10 DR57d SS51 SS56 DRp DRbooks SStrip DRstone M80 M80a M80b M80f M80d M80fn H95pet",
@@ -71,8 +72,6 @@
       "birthplace": "Å, Sønderby, Båg, Funen",
       "bapt": "1943-04-25",
       "baptplace": "Sønderby Church, Funen",
-      "death": "ABT 1979",
-      "dref": "F3",
       "linkref": "SB43",
       "aliases": [
         [
@@ -90,7 +89,9 @@
       ],
       "confirmation": "1957-04-07",
       "confplace": "Dreslette, Funen",
-      "confref": "DR57"
+      "confref": "DR57",
+      "deathNote": "Family estimate 1978–79. Possibly reported in February 1980. The family believes she died before the purchase in August 1980.",
+      "deathSources": "F3 F13 M80HD HF80"
     },
     "christian": {
       "given": "Christian",
@@ -3878,10 +3879,10 @@
       "The family remembered Hørve Lillebil before seeing the photograph, and recognised Asnæs Bilen when prompted."
     ],
     "F6": [
-      "Family identification · 1988 taxi portrait",
+      "Family identification · archive photograph",
       "",
       null,
-      "The family recognised Harry in Odsherred Lokalarkiv B19869."
+      "The grandchild recognised Harry in an archive photograph. The exchange does not specify which image. The operator, taxi number and Hørve listing independently connect the 1988 picture with the business."
     ],
     "G49": [
       "Gentofte Church · wedding no. 22, 1949",
@@ -5867,7 +5868,7 @@
       "Hørve Lillebil · Harry Jensen, 1994",
       "https://bibliotek.holbaek.dk/sites/default/files/2024-09/Den%20r%C3%B8de%20lokalbog%201994.pdf#page=220",
       "Directory-Horve1994.jpg",
-      "Den røde lokalbog 1994, Hørve, printed page 436, second column. The dash repeats Hørve from the preceding group. This entry names Harry Jensen at Skolegade 13. The final six digits of 53 45 66 46 match the taxi in the family-recognised photograph."
+      "Den røde lokalbog 1994, Hørve, printed page 436, second column. The dash repeats Hørve from the preceding group. This entry names Harry Jensen at Skolegade 13. The final six digits of 53 45 66 46 match the taxi in the 1988 photograph."
     ],
     "T98": [
       "Krak · Asnæsbilen in Fårevejle, 1998",
@@ -7326,6 +7327,42 @@
       "https://www2.statsbiblioteket.dk/mediestream/avis/record/doms_aviser_page:uuid:dc94a67c-096f-4ca4-8059-994eef59cf23/query/%22Harry%20Jensen%204%20qh%20Ordrup%22~20",
       null,
       "A wider proximity search gives one further hit on p. 13. It predates the 1978 entry. We have no original text to establish its meaning, so we retain the registration date from the official book."
+    ],
+    "HSTa": [
+      "Tårnby · boys, August 1933",
+      "https://arkivalieronline.rigsarkivet.dk/da/billedviser?bsid=158008#158008,26529995",
+      null,
+      "Contraministerial book, images 65–68. No convincing identification near the possible date of 11 August. Supplementary entries and a different date remain possible."
+    ],
+    "HSKa": [
+      "Kastrup · boys, August 1933",
+      "https://arkivalieronline.rigsarkivet.dk/da/billedviser?bsid=152524#152524,25393602",
+      null,
+      "Contraministerial book, images 187–191. No convincing identification near the possible date of 11 August. Supplementary entries and a different date remain possible."
+    ],
+    "HSDr": [
+      "Dragør · boys, August 1933",
+      "https://arkivalieronline.rigsarkivet.dk/da/billedviser?bsid=149010#149010,24631486",
+      null,
+      "Contraministerial book, images 16–17. No convincing identification near the possible date of 11 August. Supplementary entries and a different date remain possible."
+    ],
+    "HSSM": [
+      "Store Magleby · boys, August 1933",
+      "https://arkivalieronline.rigsarkivet.dk/da/billedviser?bsid=156922#156922,26314321",
+      null,
+      "Contraministerial book, images 93–95. No convincing identification near the possible date of 11 August. Supplementary entries and a different date remain possible."
+    ],
+    "HSIb": [
+      "Islands Brygges · boys, August 1933",
+      "https://arkivalieronline.rigsarkivet.dk/da/billedviser?bsid=152168#152168,25319495",
+      null,
+      "Contraministerial book, images 14–17. No convincing identification near the possible date of 11 August. Supplementary entries and a different date remain possible."
+    ],
+    "HSNa": [
+      "Nathanaels · boys, August 1933",
+      "https://arkivalieronline.rigsarkivet.dk/da/billedviser?bsid=153973#153973,25671441",
+      null,
+      "Contraministerial book, images 52–56. No convincing identification near the possible date of 11 August. Supplementary entries and a different date remain possible."
     ]
   }
 }

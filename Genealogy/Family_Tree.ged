@@ -112,10 +112,12 @@
 2 PLAC Skolegade 13, 4534 Hørve, Danmark
 2 NOTE Adressen er bekræftet af familien. De præcise bopælsdatoer er ukendte.
 2 SOUR @S547@
-1 DEAT
-2 DATE BET 1995 AND 1997
+1 DEAT Y
+2 NOTE Familiens skøn var 1995–97. En mulig nekrolog og et skiftenotat peger på foråret 1995. Datoen er ukendt.
 2 SOUR @S3@
-2 NOTE Skøn ud fra familiens erindring om alder. Det præcise tidspunkt kendes ikke.
+2 SOUR @S555@
+2 SOUR @S327@
+2 SOUR @S548@
 1 NOTE Du huskede Skolegade og bekræftede, at nummer 13 i Hørve også var Harrys hjem. Den 22. november 1988 blev der tinglyst et auktionsskøde til Harry Jensen på huset. Tre uger senere blev Harry fotograferet i sin taxa med e
 2 CONC n håndfuld reflekser. Nummeret på døren er det samme som ud for hans navn i telefonbogen. I 1991 stod han ved begge de firmaer, du husker, Hørve Lillebil og Asnæsbilen.
 1 NOTE I tingbogen for den tidligere firmaadresse, Vallekildevej 18, står der Harry Frode Jensen i 1980. To avissider fra 1985 har det fulde navn tæt på vognmand og Hørve. Adressen på skødet passer også med en mulig dødsomtal
@@ -210,6 +212,12 @@
 1 SOUR @S581@
 1 SOUR @S582@
 1 SOUR @S583@
+1 SOUR @S584@
+1 SOUR @S585@
+1 SOUR @S586@
+1 SOUR @S587@
+1 SOUR @S588@
+1 SOUR @S589@
 1 FAMS @F3@
 0 @I7@ INDI
 1 NAME Marryon /Daurehøj/
@@ -235,10 +243,12 @@
 2 DATE 7 APR 1957
 2 PLAC Dreslette, Fyn, Danmark
 2 SOUR @S437@
-1 DEAT
-2 DATE ABT 1979
+1 DEAT Y
+2 NOTE Familiens skøn var 1978–79. En mulig dødsomtale er fra februar 1980. Du mener, at hun allerede var død, da Harry købte huset i august.
 2 SOUR @S3@
-2 NOTE Skøn ud fra familiens erindring om alder. Det præcise tidspunkt kendes ikke.
+2 SOUR @S572@
+2 SOUR @S575@
+2 SOUR @S561@
 1 NOTE Du kendte hende som Marion og bekræftede, at Marryon i de fynske kilder var din mormor. Hun blev født i Å og døbt i Sønderby Kirke. Hun voksede op i Brunshuse. Hendes lokalarkiv har to poesibøger fra hendes skoletid. D
 2 CONC u husker, at hun og Harry boede nær Amagerfælledvej og i Tappernøje.
 1 NOTE Du husker, at hun formentlig allerede var død, da Harry fik skøde på huset i Hørve i august 1980. Familiens første skøn var 1978–79. Den 4. februar 1980 finder avisregistret Marryon Jensen tæt på Harry Jensen på side 1
@@ -7459,4 +7469,28 @@
 1 TITL Et tidligere avisspor · 1. oktober 1977
 1 NOTE https://www2.statsbiblioteket.dk/mediestream/avis/record/doms_aviser_page:uuid:dc94a67c-096f-4ca4-8059-994eef59cf23/query/%22Harry%20Jensen%204%20qh%20Ordrup%22~20
 1 NOTE Holbæk Amts Venstreblad, side 13. En bredere nærhedssøgning på Harry Jensen, 4 qh og Ordrup finder også denne side. Det er før tinglysningen i 1978. Vi kan ikke fastslå, hvad omtalen går ud på.
+0 @S584@ SOUR
+1 TITL Tårnby Sogn · drenge født omkring august 1933
+1 NOTE https://arkivalieronline.rigsarkivet.dk/da/billedviser?bsid=158008#158008,26529995
+1 NOTE Kontraministerialbogen, opslag 65–68. Der er fødsler 9. og 19. august i den lokale række. Ingen sikker indførsel for Harry. Datoen er kun et spor.
+0 @S585@ SOUR
+1 TITL Kastrup Sogn · drenge født omkring august 1933
+1 NOTE https://arkivalieronline.rigsarkivet.dk/da/billedviser?bsid=152524#152524,25393602
+1 NOTE Kontraministerialbogen, opslag 187–191. I den lokale række kommer der efter juli to fødsler senere i august. Ingen passer med navnet og den mulige dato. Datoen er kun et spor.
+0 @S586@ SOUR
+1 TITL Dragør Sogn · drenge født omkring august 1933
+1 NOTE https://arkivalieronline.rigsarkivet.dk/da/billedviser?bsid=149010#149010,24631486
+1 NOTE Kontraministerialbogen, opslag 16–17. I dette udsnit findes blandt andet en fødsel 24. august. Der er intet sikkert match på Harry. Datoen er kun et spor.
+0 @S587@ SOUR
+1 TITL Store Magleby Sogn · drenge født omkring august 1933
+1 NOTE https://arkivalieronline.rigsarkivet.dk/da/billedviser?bsid=156922#156922,26314321
+1 NOTE Kontraministerialbogen, opslag 93–95. Rækken går fra juni til oktober 1933. Der står intet sikkert match mellem de to måneder. Datoen er kun et spor.
+0 @S588@ SOUR
+1 TITL Islands Brygges Sogn · drenge født omkring august 1933
+1 NOTE https://arkivalieronline.rigsarkivet.dk/da/billedviser?bsid=152168#152168,25319495
+1 NOTE Kontraministerialbogen, opslag 14–17. De lokale drenge født den 9. og 14. august har andre navne. Ingen sikker indførsel for Harry. Datoen er kun et spor.
+0 @S589@ SOUR
+1 TITL Nathanaels Sogn · drenge født omkring august 1933
+1 NOTE https://arkivalieronline.rigsarkivet.dk/da/billedviser?bsid=153973#153973,25671441
+1 NOTE Kontraministerialbogen, opslag 52–56. Flere drenge er født i august 1933. Ingen af navnene og datoerne identificerer Harry. Datoen er kun et spor.
 0 TRLR

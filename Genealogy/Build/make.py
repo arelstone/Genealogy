@@ -58,7 +58,8 @@ def people():
         row('Occupation',p.get('work'))
         if p.get('residence'):
             row('Residence, family recollection',p['residence'])
-        if 'death' in p:row('Died',fmt(p['death'])+(' · '+p['deathplace'] if 'deathplace' in p else '')+(' (family)' if k in ['niels','harry','marion'] else ''))
+        if 'death' in p:row('Died',fmt(p['death'])+(' · '+p['deathplace'] if 'deathplace' in p else '')+(' (family)' if k=='niels' else ''))
+        if p.get('deathNote'):row('Death, uncertain date',p['deathNote'])
         if k=='yvonne':row('Died','Mid-2000s (family estimate)')
         if 'memorial' in p:row('Burial, family recollection',p['memorial'])
         if 'burial' in p:row('Urn interred',p['burial'])
@@ -150,15 +151,18 @@ def gedcom(P, F, S, target=Path('Family_Tree.ged')):
                 z+=['1 RESI','2 PLAC '+country(p['residence'])]
                 write(2,'NOTE','Adressen er bekræftet af familien. De præcise bopælsdatoer er ukendte.')
                 cite(2,p['resref'])
-            dref=p.get('dref') or {'niels':'F1','harry':'F3','marion':'F3','senius':'R15','margrethe':'R15','caroline':'O20','christian':'D50','georg':'V64','ellen':'V66','yvonne':'F1'}.get(k)
+            dref=p.get('dref') or {'niels':'F1','senius':'R15','margrethe':'R15','caroline':'O20','christian':'D50','georg':'V64','ellen':'V66','yvonne':'F1'}.get(k)
             if 'death' in p:
                 z.extend(['1 DEAT','2 DATE '+gd(p['death'])])
                 if p.get('deathplace'):z.append('2 PLAC '+country(p['deathplace']))
                 if dref:cite(2,dref)
-                if k in ('marion','harry'):write(2,'NOTE','Skøn ud fra familiens erindring om alder. Det præcise tidspunkt kendes ikke.')
             else:
                 z.append('1 DEAT Y')
-                if k=='yvonne':write(2,'NOTE','Død i midten af 2000’erne ifølge familien.');cite(2,'F1')
+                if p.get('deathNote'):
+                    write(2,'NOTE',p['deathNote'])
+                    for ref in p['deathSources'].split():
+                        cite(2,ref)
+                elif k=='yvonne':write(2,'NOTE','Død i midten af 2000’erne ifølge familien.');cite(2,'F1')
                 else:write(2,'NOTE','Personen regnes for afdød ud fra kildernes alder. Datoen er ukendt.')
             if p.get('cremation'):
                 z+=['1 CREM','2 DATE '+gd(p['cremation'])]
