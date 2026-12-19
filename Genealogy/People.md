@@ -1,0 +1,166 @@
+# People in the tree
+
+Living relatives are shown by role in the [family tree](Family_Tree.md). Each profile lists the documents used and any gaps.
+
+- [Lars Albrechtsen](People/larsA.md) · Paternal 4× great-grandfather
+- [Maren Bjørn Allerup](People/maren.md) · Paternal 7× great-grandmother
+- [Ane Cathrine Andersen](People/ane.md) · Paternal great-great-grandmother
+- [Bodil Andersen](People/bodil.md) · Paternal 3× great-grandmother
+- [Mads Andersen](People/madsC.md) · Paternal 10× great-grandfather
+- [Ane Marie](People/aneK.md) · Maternal 4× great-grandmother
+- [Helle Sørensdatter Bagge](People/helle.md) · Paternal 8× great-grandmother
+- [Søren Jensen Bagge](People/bagge.md) · Paternal 9× great-grandfather
+- [Jens Nielsen Bang](People/jensB.md) · Paternal 10× great-grandfather
+- [Margrethe Jensdatter Bang](People/bang.md) · Paternal 9× great-grandmother
+- [Niels Bang](People/nielsB.md) · Paternal 11× great-grandfather
+- [Georgina Bendixen](People/georgine.md) · Paternal 4× great-grandmother
+- [Hans Bendixen](People/hb.md) · Paternal 6× great-grandfather
+- [Rasmus Bendixen](People/rasmus.md) · Paternal 5× great-grandfather
+- [Ane Bentsdatter](People/aneB.md) · Paternal 4× great-grandmother
+- [Anna Callenius](People/annaC.md) · Paternal 11× great-grandmother
+- [Johanne Marie Christensdatter](People/johanne.md) · Paternal 5× great-grandmother
+- [Kirsten Christensdatter](People/kirsten.md) · Paternal 4× great-grandmother
+- [Karen Christensdatter Ingstrup](People/karen.md) · Paternal 4× great-grandmother
+- [Christiane Christensen](People/christianeO.md) · Paternal 3× great-grandmother
+- [Peder Christensen](People/pederC.md) · Paternal 4× great-grandfather
+- [Christen Christensen Ingstrup](People/christenI.md) · Paternal 5× great-grandfather
+- [Hans Adolf Christiansen](People/hansAdolf.md) · Maternal great-great-grandfather
+- [Jacob Christiansen](People/jacobC.md) · Paternal 4× great-grandfather
+- [Peder Vilhelm Christiansen](People/pederVil.md) · Maternal 3× great-grandfather
+- [Sonja Christiansen](People/sonjaC.md) · Maternal great-grandmother
+- [Ane Christophersdatter](People/aneC.md) · Paternal 4× great-grandmother
+- [Anders Madsen Cold](People/andersc.md) · Paternal 9× great-grandfather
+- [Birgitte Andersdatter Cold](People/cold.md) · Paternal 8× great-grandmother
+- [Poul Corneliussen](People/poulc.md) · Paternal 9× great-grandfather
+- [Christian Richard Daurehøj](People/christianD.md) · Maternal great-grandfather
+- [Marryon Daurehøj](People/marion.md) · Maternal grandmother
+- [Dorthe Fincke](People/dortheF.md) · Paternal 10× great-grandmother
+- [Thomas Fincke](People/thomasF.md) · Paternal 11× great-grandfather
+- [Ermegaard Margrethe Fog](People/erm.md) · Paternal 6× great-grandmother
+- [Rasmus Davidsen Fog](People/fog.md) · Paternal 7× great-grandfather
+- [Margrethe Mathiasdatter Foss](People/foss.md) · Paternal 9× great-grandmother
+- [Christian Grønbech](People/christian.md) · Paternal great-grandfather
+- [Ida Cecilie Grønbech](People/idaC.md) · Christian’s older sister
+- [Indiana Elisabeth Marie Grønbech](People/indiana.md) · Christian’s older sister
+- [Michael Nielsen Grønbech](People/michael.md) · Paternal 3× great-grandfather
+- [Niels Christian Grønbech](People/niels.md) · Paternal grandfather
+- [Niels Senius Vilhelm Grønbech](People/senius.md) · Paternal great-great-grandfather
+- [Nielsine Vilhelmine Grønbech](People/nielsine.md) · Christian’s younger sister
+- [Søren Hilbert Michael Grønbech](People/hilbert.md) · Christian’s older brother
+- [Axel Grønbek](People/axelG.md) · Christian’s younger brother
+- [Ida Grønbek](People/ida.md) · Christian’s younger sister
+- [Birgitte Poulsdatter Grønnevald](People/bgv.md) · Paternal 7× great-grandmother
+- [Poul Zachariasen Grønnevald](People/poulz.md) · Paternal 8× great-grandfather
+- [Ellen Hansdatter](People/ehans.md) · Paternal 4× great-grandmother
+- [Johanne Hansdatter](People/johanneH.md) · Paternal 4× great-grandmother
+- [Inger Kirstine Hansen](People/ingerK.md) · Paternal 3× great-grandmother
+- [Maren Kirstine Hansen](People/marenHan.md) · Maternal 3× great-grandmother
+- [Willum Hansen](People/willumH.md) · Paternal 4× great-grandfather
+- [Jens Henriksen](People/jensH.md) · Paternal 8× great-grandfather
+- [Sara Frantzdatter Hummer](People/sara.md) · Paternal 9× great-grandmother
+- [Søster Ivars](People/sosterI.md) · Paternal 11× great-grandmother
+- [Anders Jacobsen](People/ajac.md) · Paternal 4× great-grandfather
+- [Inger Jakobsen](People/inger.md) · Paternal great-great-grandmother
+- [Jens Jakobsen](People/jensJ.md) · Paternal 3× great-grandfather
+- [Mette Marie Jensdatter](People/metteMJ.md) · Paternal 4× great-grandmother
+- [Sidse Jensdatter](People/sidseJ.md) · Paternal 5× great-grandmother
+- [Anna Jensen](People/annaJ.md) · Maternal great-great-grandmother
+- [Bolette Marie Jensen](People/boletteD.md) · Maternal 3× great-grandmother
+- [Christian Jensen](People/christianUng.md) · Maternal 4× great-grandfather
+- [Harry Jensen](People/harry.md) · Maternal grandfather
+- [Karen Jensen](People/karenUng.md) · Maternal 3× great-grandmother
+- [Maren Kirstine Jensen](People/marenJen.md) · Maternal 3× great-grandmother
+- [Mikkel Jensen](People/mikkelK.md) · Maternal 4× great-grandfather
+- [Laurids Jessen](People/laurids.md) · Paternal 4× great-grandfather
+- [Mathea Nicoline Jessen](People/mathea.md) · Paternal 3× great-grandmother
+- [Peter Johannesen](People/pederJ.md) · Paternal 3× great-grandfather
+- [Anne Marie Johansen](People/anneBru.md) · Maternal 4× great-grandmother
+- [Ellen Kirstine Johansen](People/ellen.md) · Paternal great-grandmother
+- [Hans Christian Johansen](People/hans.md) · Paternal great-great-grandfather
+- [Bodil Jørgensdatter](People/bodilJ.md) · Paternal 5× great-grandmother
+- [Albrecht Knudsen](People/albK.md) · Paternal 5× great-grandfather
+- [Bodil Larsdatter](People/bodilL.md) · Paternal 3× great-grandmother
+- [Anders Larsen](People/andersl.md) · Paternal 3× great-grandfather
+- [Ellen Margrethe Larsen](People/margrethe.md) · Paternal great-great-grandmother
+- [Jørgen Larsen](People/jorgenL.md) · Paternal 6× great-grandfather
+- [Kirsten Larsen](People/kirstenUng.md) · Maternal 4× great-grandmother
+- [Hedvig Kirstine Meier](People/hedvig.md) · Paternal 4× great-grandmother
+- [Andreas Christian Mejer](People/andreasM.md) · Paternal 5× great-grandfather
+- [Christian Frederik Mejer](People/christianM.md) · Paternal 6× great-grandfather
+- [Emanuel Mejer](People/emanuelM.md) · Brother of Christian Frederik Mejer
+- [Erich Wilhelm Mejer](People/ericM.md) · Brother of Christian Frederik Mejer
+- [Friderich Mejer](People/wilhelmM.md) · Paternal 7× great-grandfather
+- [Jens Mejer](People/jensM.md) · Brother of Christian Frederik Mejer
+- [Johanne Cathrine Michelsdatter](People/cathrineI.md) · Paternal 5× great-grandmother
+- [Niels Andreas Michelsen Grønbech](People/andreas.md) · Paternal 4× great-grandfather
+- [Anton Frederik Mikkelsen](People/antonM.md) · Older brother of Caroline Jenny Andrea Mikkelsen
+- [Caroline Jenny Andrea Mikkelsen](People/caroline.md) · Paternal great-great-grandmother
+- [Christian Andreas Mikkelsen](People/christianAndreasM.md) · Older brother of Caroline Jenny Andrea Mikkelsen
+- [Ferdinand Emil Mikkelsen](People/ferdinandM.md) · Younger brother of Caroline Jenny Andrea Mikkelsen
+- [Georgine Mikkelsen](People/georgineM.md) · Older sister of Caroline Jenny Andrea Mikkelsen
+- [Julie Kirstine Mikkelsen](People/julieM.md) · Younger sister of Caroline Jenny Andrea Mikkelsen
+- [Kristen Andreas Mikkelsen](People/kristenM.md) · Younger brother of Caroline Jenny Andrea Mikkelsen
+- [Laurids Michael Mikkelsen](People/lauridsM.md) · Older brother of Caroline Jenny Andrea Mikkelsen
+- [Otto Mikkelsen](People/ottoM.md) · Younger brother of Caroline Jenny Andrea Mikkelsen
+- [Thomas Mikkelsen](People/thomas.md) · Paternal 3× great-grandfather
+- [David Monrad](People/davidM.md) · Paternal 11× great-grandfather
+- [Erik Johansen Monrad](People/bishop.md) · Paternal 9× great-grandfather
+- [Frederik Eriksen Monrad](People/frederikm.md) · Paternal 8× great-grandfather
+- [Hans Rhumann Frederiksen Monrad](People/hrm.md) · Paternal 7× great-grandfather
+- [Johannes Davidsen Monrad](People/johM.md) · Paternal 10× great-grandfather
+- [Erich Hansen Monrath](People/erich.md) · Paternal 6× great-grandfather
+- [Mathæa Nicoline Monrath](People/matha.md) · Paternal 5× great-grandmother
+- [Eline Nielsdatter](People/eline.md) · Paternal 10× great-grandmother
+- [Hedvig Kirstine Nielsdatter](People/hedvigN.md) · Paternal 6× great-grandmother
+- [Anders Nielsen](People/osloA.md) · Paternal 11× great-grandfather
+- [Ane Kirstine Nielsen](People/aneKirstine2.md) · Birthe Johanne Olsen’s stepmother
+- [Christine Elisabeth Nielsen](People/christineHj.md) · Paternal 3× great-grandmother
+- [Ane Marie Nielsen Fløjborg](People/aneFloej.md) · Wife of Peder Christian Daurehøj
+- [Michel Nielsen Grønbech](People/michel.md) · Paternal 5× great-grandfather
+- [Mette Olufsdatter Nørup](People/mette.md) · Paternal 9× great-grandmother
+- [Ole Christensen Nørup](People/oleN.md) · Paternal 10× great-grandfather
+- [Michel Olesen](People/olesen.md) · Paternal 4× great-grandfather
+- [Agnes Marie Olsen](People/agnes.md) · Sister of your great-grandmother Birthe
+- [Anders Olaf Olsen](People/andersO.md) · Brother of your great-grandmother Birthe
+- [Axel Villiam Olsen](People/axelO.md) · Brother of your great-grandmother Birthe
+- [Birthe Johanne Olsen](People/birthe.md) · Paternal great-grandmother
+- [Lars Olsen](People/larsO.md) · Paternal 4× great-grandfather
+- [Laurits Olsen](People/laurits.md) · Paternal great-great-grandfather
+- [Willum Olsen](People/willO.md) · Paternal 4× great-grandfather
+- [Anton Viggo Valdemar Olsson](People/antonO.md) · Brother of your great-grandfather Georg
+- [Frederik Julius Olsson](People/frederik.md) · Paternal great-great-grandfather
+- [Georg Einar Olsson](People/georg.md) · Paternal great-grandfather
+- [Mathea Nikoline Georgine Olsson](People/matheaO.md) · Sister of your great-grandfather Georg
+- [Oda Julie Olsson](People/odaO.md) · Sister of your great-grandfather Georg
+- [Per Olsson](People/perO.md) · Adoptive father of Yvonne’s grandfather Frederik
+- [Yvonne Feuer Olsson](People/yvonne.md) · Paternal grandmother
+- [Johanne Pedersdatter](People/johanneP.md) · Paternal 3× great-grandmother
+- [Maren Pedersdatter](People/marenP.md) · Paternal 4× great-grandmother
+- [Anders Pedersen](People/andersHj.md) · Paternal 3× great-grandfather
+- [Hans Carl Pedersen](People/hansCarlD.md) · Younger brother of Johan Frederik Daurehøj
+- [Johan Frederik Pedersen](People/johanD.md) · Maternal 3× great-grandfather
+- [Martin Pedersen](People/martinD.md) · Maternal great-great-grandfather
+- [Peder Pedersen](People/pederBru.md) · Maternal 4× great-grandfather
+- [Peder Christian Pedersen](People/pedChrD.md) · Younger brother of Johan Frederik Daurehøj
+- [Petra Nielsine Pedersen](People/petraD.md) · First cousin of Martin Daurehøj
+- [Øllegaard Poulsdatter](People/ollegaard.md) · Paternal 8× great-grandmother
+- [Alma Augusta Rasmussen](People/almaAugusta.md) · Maternal great-great-grandmother
+- [Niels Rasmussen](People/nielsRas.md) · Maternal 3× great-grandfather
+- [Frants Nielsen Riber](People/frants.md) · Paternal 10× great-grandfather
+- [Elisabeth Kirstine Pallesdatter Saabye](People/saabye.md) · Paternal 6× great-grandmother
+- [Niels Nielsen Saabye](People/nsa.md) · Paternal 8× great-grandfather
+- [Palle Nielsen Saabye](People/palle.md) · Paternal 7× great-grandfather
+- [Christian Bernhard Snitkjer](People/christianSn.md) · Husband of Martin Daurehøj’s cousin Petra
+- [Anna Magdalene Edvardsdatter Storch](People/annaS.md) · Paternal 7× great-grandmother
+- [Edvard Samuelsen Storch](People/edvard.md) · Paternal 8× great-grandfather
+- [Samuel Storch](People/samuel.md) · Paternal 9× great-grandfather
+- [Anna Dorthea Jensdatter Torm](People/annaT.md) · Paternal 7× great-grandmother
+- [Erik Olufsen Torm](People/erikT.md) · Paternal 9× great-grandfather
+- [Mette Eriksdatter Torm](People/metteT.md) · Paternal 8× great-grandmother
+- [Ole Villumsen](People/oleV.md) · Paternal 3× great-grandfather
+- [Anna Johansdatter Voget](People/annaV.md) · Paternal 10× great-grandmother
+- [Johan Voget](People/johanV.md) · Paternal 11× great-grandfather
+- [Johanne Cecilia Willumsdatter](People/cecilia.md) · Paternal 3× great-grandmother
+- [Kirstine Marcusdatter With](People/with.md) · Paternal 9× great-grandmother
+- [Ole Worm](People/oleW.md) · Paternal 10× great-grandfather
+- [Søster Worm](People/sosterW.md) · Paternal 9× great-grandmother

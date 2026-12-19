@@ -1,0 +1,3 @@
+# The working tree includes private family research and any scans stored beside it.
+/.omx/
+.DS_Store
