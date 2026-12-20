@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-Cv3wrK633+srjrOLyKUXOBln2pEqvEeDI7F8q6vL+9o=' 'sha256-vYvyPus8rDIyBsnGc6El4pHCRjOXg3gx4PmHIo3D4fc='; style-src 'unsafe-inline'; img-src 'self' blob: data:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Vores slægt · Familiearkivet</title>
+<style id="style">
+*{box-sizing:border-box}
+:root{--ink:#193f36;--paper:#f8f6ee;--quiet:#52665e;--gold:#96672e;--serif:'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif;color:var(--ink);background:var(--paper);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif}
+body{margin:0;min-height:100vh;min-height:100svh;display:grid;place-items:center;padding:clamp(28px,6vw,104px);background:radial-gradient(ellipse at 42% 33%,#fffdf650,transparent 65%)}
+body:before{content:"";position:fixed;inset:clamp(10px,1.55vw,25px);border:1px solid #a68d5a56;pointer-events:none}
+main{width:min(100%,1030px);display:grid;align-items:center;grid-template-columns:1.13fr 1fr;gap:clamp(52px,8.5vw,142px)}
+.landscape{display:block;width:100%;height:auto;max-height:76svh;object-fit:contain}
+section{padding:1rem 0;max-width:395px}
+.kicker{display:flex;align-items:center;gap:14px;color:var(--gold);font-size:11px;font-weight:650;letter-spacing:.21em;text-transform:uppercase}
+.kicker:before{content:"";width:39px;height:1px;background:currentColor}
+h1{font:500 clamp(54px,5.55vw,86px)/1.07 var(--serif);letter-spacing:-.055em;margin:19px 0 16px}
+.intro{font:400 18px/1.53 var(--serif);color:var(--quiet);margin:0 0 35px;max-width:32ch}
+label{display:block;font-size:14px;font-weight:600;margin-bottom:8px}
+.field{display:flex;align-items:center;border:1px solid #b5bdb0;border-radius:10px;background:#fffefa;box-shadow:0 2px 3px #011b0804}
+.field:focus-within{border-color:var(--ink);box-shadow:0 0 0 3px #21534018}
+input,button{font:inherit;color:inherit;background:none;border:0}
+input{width:100%;min-width:0;padding:14px 0 14px 17px;font-size:17px;outline:none}
+input[type=password]{letter-spacing:.12em}
+button{cursor:pointer;display:flex;justify-content:center;align-items:center;gap:12px}
+button:focus-visible{outline:3px solid #34776d;outline-offset:3px}
+#eye{flex:none;padding:0 15px;align-self:stretch;color:var(--quiet);border-radius:8px}
+#eye[aria-pressed=false] .strike{display:none}
+#open{width:100%;border-radius:10px;background:#164b40;color:white;height:54px;font-weight:600;font-size:16px;margin-top:16px;box-shadow:0 3px 4px #0f332010;transition:background .15s}
+#open:enabled:hover{background:#103b33}
+#open:disabled{opacity:.74;cursor:progress}
+#notice,noscript{font-size:14px;line-height:1.45;color:#953c24}
+#notice{min-height:1.45em;margin:10px 0 0}
+#gate:has([aria-invalid=true]) .field{border-color:#953c24}
+@media(max-width:760px){
+ body{padding:38px 32px 28px}
+ main{grid-template-columns:1fr;gap:23px;width:min(100%,390px);justify-items:center}
+ .landscape{width:clamp(140px,45vw,212px);max-height:30svh}
+ section{width:100%;padding:0}
+ h1{text-align:center;font-size:clamp(46px,12vw,62px);margin:10px 0}
+ .kicker{justify-content:center;gap:10px;font-size:10px}
+ .kicker:after,.kicker:before{content:"";height:1px;width:25px;background:currentColor}
+ .intro{font-size:17px;text-align:center;margin:0 auto 23px}
+}
+@media(max-height:520px) and (min-width:600px){
+ body{padding:26px 40px}
+ main{grid-template-columns:.75fr 1fr;gap:32px}
+ .landscape{max-height:75svh;width:100%}
+ section{padding:0}h1{font-size:43px;margin:6px 0}
+ .intro{font-size:16px;margin-bottom:16px}
+}
+</style>
+</head>
+<body>
+<main>
+  <img class="landscape" src="./beech.svg" width="460" height="520" alt="">
+  <section aria-labelledby="heading">
+    <div class="kicker">Familiearkivet</div>
+    <h1 id="heading">Vores slægt</h1>
+    <p class="intro">Skriv adgangskoden for at udforske stamtræet og læse familiens historier.</p>
+    <form id="gate">
+      <label for="password">Adgangskode</label>
+      <div class="field">
+        <input id="password" type="password" autocomplete="current-password" autocapitalize="off" spellcheck="false" aria-describedby="notice" required>
+        <button id="eye" type="button" aria-label="Vis adgangskode" aria-pressed="false">
+          <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1.5 12S5 4.7 12 4.7 22.5 12 22.5 12 19 19.3 12 19.3 1.5 12 1.5 12Z"/><circle cx="12" cy="12" r="3.3"/><path class="strike" d="M3 3l18 18"/></svg>
+        </button>
+      </div>
+      <button id="open" type="submit"><span id="label">Åbn stamtræet</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></button>
+      <p role="alert" id="notice"></p>
+      <noscript>Slå JavaScript til for at åbne stamtræet.</noscript>
+    </form>
+  </section>
+</main>
+<script id="package" type="application/json">{"salt":"0/DXZ0cetnSs6AqOlZawlg==","iterations":600000,"entry":"fb8a109e4fa31e783d9ff84a733d779f.bin"}</script>
+<script>(() => {
+  'use strict';
+  const config = JSON.parse(document.getElementById('package').textContent);
+  const bundled = new Map(Array.from(document.querySelectorAll('script[data-packet]'),
+    element => [element.dataset.packet, element.textContent]));
+  const encoder = new TextEncoder();
+  const el = id => document.getElementById(id);
+  const input = el('password'), submit = el('open'), notice = el('notice');
+  const eye = el('eye');
+
+  eye.addEventListener('click', () => {
+    const visible = input.type === 'password';
+    input.type = visible ? 'text' : 'password';
+    eye.setAttribute('aria-pressed', String(visible));
+    eye.setAttribute('aria-label', visible ? 'Skjul adgangskode' : 'Vis adgangskode');
+    input.focus();
+  });
+  input.addEventListener('input', () => {
+    input.removeAttribute('aria-invalid');
+    notice.textContent = '';
+  });
+
+  async function openFile(key, name) {
+    let data;
+    if (bundled.has(name)) {
+      data = Uint8Array.from(atob(bundled.get(name)), ch => ch.charCodeAt(0));
+    } else {
+      const response = await fetch('./' + name, { credentials: 'omit', redirect: 'error' });
+      if (!response.ok) throw new Error('Download failed');
+      data = new Uint8Array(await response.arrayBuffer());
+    }
+    if (data.length < 28) throw new Error('Incomplete file');
+    return crypto.subtle.decrypt({
+      name:'AES-GCM', iv:data.subarray(0,12), additionalData:encoder.encode(name)
+    }, key, data.subarray(12));
+  }
+
+  function archiveFor(key, assets) {
+    const packs = new Map(), pictures = new Map();
+    function readPack(name) {
+      if (!packs.has(name)) {
+        const pending = openFile(key, name).catch(error => {
+          if (packs.get(name) === pending) packs.delete(name);
+          throw error;
+        });
+        if (packs.size >= 12) packs.delete(packs.keys().next().value);
+        packs.set(name, pending);
+      }
+      return packs.get(name);
+    }
+    async function read(id, type) {
+      const parts = await Promise.all(assets[id].map(async ([name, offset, length]) =>
+        new Uint8Array(await readPack(name), offset, length)));
+      return new Blob(parts, {type});
+    }
+    async function fill(img) {
+      const id = img.dataset.asset;
+      if (!pictures.has(id)) {
+        pictures.set(id, read('doc-' + id, 'image/jpeg').then(blob => URL.createObjectURL(blob)));
+      }
+      try {
+        const url = await pictures.get(id);
+        if (img.dataset.asset === id) img.src = url;
+      } catch {
+        pictures.delete(id);
+        if (img.dataset.asset === id) img.alt = 'Billedet kunne ikke hentes. Åbn kilden igen.';
+      }
+    }
+    const observer = new IntersectionObserver(items => {
+      for (const item of items) if (item.isIntersecting) {
+        observer.unobserve(item.target);
+        fill(item.target);
+      }
+    }, {rootMargin:'180px'});
+    return {
+      picture(img, id, now = false) {
+        img.removeAttribute('src');
+        img.dataset.asset = id;
+        if (now) fill(img);
+        else observer.observe(img);
+      },
+      file(id) { return read('file-' + id, id === 'ged' ? 'application/octet-stream' : 'application/pdf'); }
+    };
+  }
+
+  function showReader({html, assets}, key) {
+    const reader = new DOMParser().parseFromString(html, 'text/html');
+    const script = reader.querySelector('script:not([type])');
+    script.remove();
+    window.familyArchive = archiveFor(key, assets);
+    document.title = reader.title;
+    el('style').textContent = reader.querySelector('style').textContent +
+      '#lock{display:grid;place-items:center;min-width:36px;height:38px;border:1px solid var(--line);border-radius:11px;color:var(--green)}' +
+      '#lock:hover{background:var(--soft)}@media(max-width:400px){.topactions{gap:5px}.brand{gap:5px;font-size:21px}}';
+    document.body.replaceWith(document.adoptNode(reader.body));
+    const lock = document.createElement('button');
+    lock.id = 'lock';
+    lock.type = 'button';
+    lock.title = 'Lås siden';
+    lock.setAttribute('aria-label', lock.title);
+    lock.innerHTML = '<svg width="18" height="18" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="4" y="10" width="16" height="11" rx="3"/><path d="M7 10V7a5 5 0 0 1 10 0v3M12 14v3"/></svg>';
+    el('downloads').after(lock);
+    lock.onclick = () => {
+      history.replaceState(null, '', location.pathname);
+      location.reload();
+    };
+    addEventListener('pagehide', event => { if (event.persisted) document.body.hidden = true; });
+    addEventListener('pageshow', event => { if (event.persisted) location.reload(); });
+    const main = document.createElement('script');
+    main.textContent = script.textContent;
+    document.body.append(main);
+  }
+
+  el('gate').addEventListener('submit', async event => {
+    event.preventDefault();
+    if (submit.disabled) return;
+    if (!window.crypto?.subtle || !window.DecompressionStream) {
+      notice.textContent = 'Åbn siden via HTTPS i en nyere browser.';
+      return;
+    }
+    submit.disabled = true;
+    input.readOnly = true;
+    eye.disabled = true;
+    el('label').textContent = 'Åbner …';
+    notice.textContent = '';
+    try {
+      const salt = Uint8Array.from(atob(config.salt), ch => ch.charCodeAt(0));
+      const secret = await crypto.subtle.importKey('raw', encoder.encode(input.value.normalize('NFC')), 'PBKDF2', false, ['deriveKey']);
+      const key = await crypto.subtle.deriveKey({name:'PBKDF2', salt, iterations:config.iterations, hash:'SHA-256'},
+        secret, {name:'AES-GCM', length:256}, false, ['decrypt']);
+      const plain = await openFile(key, config.entry);
+      input.value = '';
+      const stream = new Blob([plain]).stream().pipeThrough(new DecompressionStream('gzip'));
+      const content = await new Response(stream).json();
+      showReader(content, key);
+    } catch (error) {
+      if (error.name === 'OperationError') {
+        notice.textContent = 'Adgangskoden er forkert. Prøv igen.';
+        input.setAttribute('aria-invalid', 'true');
+        input.select();
+      } else {
+        notice.textContent = 'Siden kunne ikke åbnes. Tjek forbindelsen, og genindlæs siden.';
+      }
+      input.readOnly = false;
+      input.focus();
+      eye.disabled = false;
+      submit.disabled = false;
+      el('label').textContent = 'Åbn stamtræet';
+    }
+  });
+})();
+</script>
+</body>
+</html>
