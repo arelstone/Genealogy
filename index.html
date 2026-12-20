@@ -6,7 +6,7 @@
 <meta name="referrer" content="no-referrer">
 <meta name="robots" content="noindex,nofollow,noarchive">
 <meta name="color-scheme" content="light">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-Cv3wrK633+srjrOLyKUXOBln2pEqvEeDI7F8q6vL+9o=' 'sha256-vYvyPus8rDIyBsnGc6El4pHCRjOXg3gx4PmHIo3D4fc='; style-src 'unsafe-inline'; img-src 'self' blob: data:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-oIbn8+XlEkkRvjcQ8bxzlUPcdb9OiO6UpPw9ZH+FEj4=' 'sha256-vYvyPus8rDIyBsnGc6El4pHCRjOXg3gx4PmHIo3D4fc='; style-src 'unsafe-inline'; img-src 'self' blob: data:; connect-src 'self'; base-uri 'none'; form-action 'none'">
 <title>Vores slægt · Familiearkivet</title>
 <style id="style">
 *{box-sizing:border-box}
@@ -104,7 +104,12 @@ button:focus-visible{outline:3px solid #34776d;outline-offset:3px}
     if (bundled.has(name)) {
       data = Uint8Array.from(atob(bundled.get(name)), ch => ch.charCodeAt(0));
     } else {
-      const response = await fetch('./' + name, { credentials: 'omit', redirect: 'error' });
+      const request = cache => fetch('./' + name, { credentials: 'omit', redirect: 'error', cache });
+      let response = await request('default').catch(() => null);
+      if (!response || [502, 503, 504].includes(response.status)) {
+        await new Promise(resolve => setTimeout(resolve, 750));
+        response = await request('reload');
+      }
       if (!response.ok) throw new Error('Download failed');
       data = new Uint8Array(await response.arrayBuffer());
     }
